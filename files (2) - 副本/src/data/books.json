@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "status": "finished",
+    "rating": 5,
+    "notes": "Completely changed how I think about building habits. The 1% improvement philosophy is genius.",
+    "finishedDate": "2026-01-15",
+    "category": "Self-Improvement"
+  },
+  {
+    "id": 2,
+    "title": "The Midnight Library",
+    "author": "Matt Haig",
+    "status": "finished",
+    "rating": 4,
+    "notes": "A beautiful exploration of regret, choice, and what makes life worth living.",
+    "finishedDate": "2025-12-20",
+    "category": "Fiction"
+  },
+  {
+    "id": 3,
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "status": "reading",
+    "rating": null,
+    "notes": "Dense but fascinating. Learning so much about how our minds actually work.",
+    "category": "Psychology"
+  },
+  {
+    "id": 4,
+    "title": "The Design of Everyday Things",
+    "author": "Don Norman",
+    "status": "finished",
+    "rating": 5,
+    "notes": "Essential reading for anyone who creates anything. Changed how I see the world.",
+    "finishedDate": "2025-11-10",
+    "category": "Design"
+  },
+  {
+    "id": 5,
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "status": "finished",
+    "rating": 5,
+    "notes": "Mind-blowing perspective on human history and what makes us unique.",
+    "finishedDate": "2025-10-05",
+    "category": "History"
+  },
+  {
+    "id": 6,
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "status": "finished",
+    "rating": 4,
+    "notes": "Practical strategies for focused work in a distracted world. Implementing these changed my productivity.",
+    "finishedDate": "2025-09-18",
+    "category": "Productivity"
+  },
+  {
+    "id": 7,
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "status": "finished",
+    "rating": 4,
+    "notes": "A simple story with profound wisdom about following your dreams.",
+    "finishedDate": "2025-08-22",
+    "category": "Fiction"
+  },
+  {
+    "id": 8,
+    "title": "Range",
+    "author": "David Epstein",
+    "status": "reading",
+    "rating": null,
+    "notes": "Challenging the specialist mindset. Being a generalist might be underrated.",
+    "category": "Non-fiction"
+  },
+  {
+    "id": 9,
+    "title": "Man's Search for Meaning",
+    "author": "Viktor Frankl",
+    "status": "finished",
+    "rating": 5,
+    "notes": "Profoundly moving. A reminder that we can choose our attitude in any circumstance.",
+    "finishedDate": "2025-07-14",
+    "category": "Philosophy"
+  }
+]

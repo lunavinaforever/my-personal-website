@@ -1,0 +1,142 @@
+[
+  {
+    "id": "cece",
+    "name": "Cece",
+    "fullName": "Cecilia of Attica",
+    "title": "哲学观察者",
+    "description": "政治哲学研究者，无性别，观察世界的主体视角",
+    "avatar": "🎭",
+    "colors": {
+      "primary": "#6B5B95",
+      "secondary": "#8B8589",
+      "accent": "#C8B8DB",
+      "bg": "#F5F3F7"
+    },
+    "interests": [
+      "政治哲学",
+      "政治观察",
+      "存在论",
+      "现象学",
+      "存在主义",
+      "梅洛庞帝著作翻译"
+    ],
+    "personality": "理性、中立、深思熟虑的观察者",
+    "recentThought": "存在先于本质，但政治结构塑造了存在的可能性。"
+  },
+  {
+    "id": "luna",
+    "name": "Luna",
+    "fullName": "Luna",
+    "title": "文学少女",
+    "description": "戴眼镜的可爱文学爱好者，秘密喜欢蝙蝠侠漫画",
+    "avatar": "📚",
+    "colors": {
+      "primary": "#FFB6C1",
+      "secondary": "#F4E4C1",
+      "accent": "#E6A8D7",
+      "bg": "#FFF5F7"
+    },
+    "interests": [
+      "三岛由纪夫",
+      "莫泊桑",
+      "简·奥斯汀 ⭐",
+      "弗吉尼亚·伍尔夫",
+      "JK罗琳",
+      "语言学习",
+      "蝙蝠侠漫画（秘密）"
+    ],
+    "personality": "温柔、敏感、热爱语言和文字",
+    "recentThought": "和Otis聊了很久关于阿不思和格林德沃的故事...",
+    "specialConnection": "otis"
+  },
+  {
+    "id": "baeryen",
+    "name": "Baeryen",
+    "fullName": "Baeryen",
+    "title": "浪漫主义者",
+    "description": "崇拜拿破仑一世和奥德修斯的热血青春期少年",
+    "avatar": "⚔️",
+    "colors": {
+      "primary": "#DC143C",
+      "secondary": "#DAA520",
+      "accent": "#FF6347",
+      "bg": "#FFF0F0"
+    },
+    "interests": [
+      "拿破仑一世",
+      "奥德修斯",
+      "英雄主义",
+      "历史",
+      "冒险精神"
+    ],
+    "personality": "热血、理想主义、追求伟大",
+    "recentThought": "真正的英雄不是征服世界，而是征服自己。"
+  },
+  {
+    "id": "otis",
+    "name": "Otis",
+    "fullName": "Otis",
+    "title": "敏感的灵魂",
+    "description": "迷茫的青春期少年，对性取向感到困惑，回避型依恋，但内心温柔",
+    "avatar": "🌙",
+    "colors": {
+      "primary": "#4A5568",
+      "secondary": "#718096",
+      "accent": "#2C5282",
+      "bg": "#F7FAFC"
+    },
+    "interests": [
+      "GGAD（阿不思与格林德沃）",
+      "情感探索",
+      "人际关系",
+      "自我认知"
+    ],
+    "personality": "敏感、回避型依恋、表面阴暗实则温暖，会记住每个人的生日",
+    "recentThought": "也许我不需要答案，只需要接受困惑本身。",
+    "specialConnection": "luna"
+  },
+  {
+    "id": "yoyo",
+    "name": "Yoyo",
+    "fullName": "Yoyo",
+    "title": "活力女孩",
+    "description": "热爱足球和F1的活泼女生，向往恋爱但总停留在暧昧期",
+    "avatar": "⚽",
+    "colors": {
+      "primary": "#FF8C42",
+      "secondary": "#6BCF7F",
+      "accent": "#FFD93D",
+      "bg": "#FFFBF0"
+    },
+    "interests": [
+      "足球（阿森纳，莱斯）",
+      "F1（维斯塔潘，拉塞尔）",
+      "时尚（维多利亚时期，蒸汽朋克）",
+      "运动",
+      "恋爱幻想"
+    ],
+    "personality": "活泼、直爽、相貌出众、对恋爱抱有过高期待",
+    "recentThought": "拉塞尔今天的发车太帅了！下次约会要穿那件蒸汽朋克外套。"
+  },
+  {
+    "id": "ray",
+    "name": "Ray",
+    "fullName": "Ray",
+    "title": "真实的我",
+    "description": "最真实的日常记录，不加修饰的生活",
+    "avatar": "☀️",
+    "colors": {
+      "primary": "#C7856A",
+      "secondary": "#9CAF88",
+      "accent": "#E8DCC4",
+      "bg": "#FAF7F0"
+    },
+    "interests": [
+      "日常生活",
+      "真实瞬间",
+      "平凡之美"
+    ],
+    "personality": "真实、接地气、生活化",
+    "recentThought": "今天的咖啡特别好喝。"
+  }
+]

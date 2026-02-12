@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Task Management SaaS",
+    "description": "A beautiful, intuitive task management application with real-time collaboration. Built with modern tech stack and focused on exceptional user experience. Features include drag-and-drop boards, team workspaces, and smart notifications.",
+    "tech": ["Next.js", "TypeScript", "PostgreSQL", "Tailwind", "WebSocket"],
+    "link": "https://example.com",
+    "github": "https://github.com/yourusername/project",
+    "featured": true,
+    "year": "2025"
+  },
+  {
+    "id": 2,
+    "title": "Personal Finance Tracker",
+    "description": "A privacy-first finance tracking app that helps users understand their spending habits. All data stored locally, with beautiful visualizations and insights. Supports multiple currencies and categories.",
+    "tech": ["React", "Chart.js", "IndexedDB", "PWA"],
+    "link": "https://example.com",
+    "github": "https://github.com/yourusername/project",
+    "featured": true,
+    "year": "2025"
+  },
+  {
+    "id": 3,
+    "title": "Community Book Club Platform",
+    "description": "A platform for book lovers to create reading groups, discuss books, and track their reading progress together. Features include virtual book clubs, reading challenges, and book recommendations.",
+    "tech": ["Next.js", "Firebase", "Tailwind", "Stripe"],
+    "link": "https://example.com",
+    "github": "https://github.com/yourusername/project",
+    "featured": true,
+    "year": "2024"
+  },
+  {
+    "id": 4,
+    "title": "Open Source Design System",
+    "description": "A comprehensive, accessible design system built with React and TypeScript. Used by several companies and open-source projects. Includes 50+ components, detailed documentation, and Figma integration.",
+    "tech": ["React", "TypeScript", "Storybook", "CSS-in-JS"],
+    "link": "https://example.com",
+    "github": "https://github.com/yourusername/project",
+    "featured": false,
+    "year": "2024"
+  }
+]

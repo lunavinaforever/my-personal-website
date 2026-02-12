@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;600;700&family=Source+Sans+3:wght@300;400;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light theme - Warm, natural palette */
+    --cream: #FAF7F0;
+    --sand: #E8DCC4;
+    --earth: #3D3226;
+    --stone: #6B5D4F;
+    --terracotta: #C7856A;
+    --sage: #9CAF88;
+    --sky: #A8C5D1;
+    
+    /* Typography */
+    --font-serif: 'Crimson Pro', Georgia, serif;
+    --font-sans: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .dark {
+    /* Dark theme - Sophisticated, moody palette */
+    --cream: #F5F1E8;
+    --sand: #3A3529;
+    --earth: #1A1613;
+    --charcoal: #0F0E0C;
+    --slate: #2A2822;
+    --ash: #B8AFA0;
+    --terracotta: #D4977B;
+    --sage: #A8BF94;
+  }
+
+  body {
+    @apply font-sans text-stone dark:text-ash;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-earth dark:text-cream;
+  }
+}
+
+@layer components {
+  .nav-link {
+    @apply text-stone dark:text-ash hover:text-terracotta dark:hover:text-sage transition-colors duration-200 text-sm tracking-wide uppercase;
+  }
+
+  .section-title {
+    @apply font-serif text-4xl md:text-5xl lg:text-6xl text-earth dark:text-cream mb-6 leading-tight;
+  }
+
+  .section-subtitle {
+    @apply text-lg md:text-xl text-stone dark:text-ash leading-relaxed max-w-3xl;
+  }
+
+  .card {
+    @apply bg-white dark:bg-slate rounded-lg overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-1;
+  }
+
+  .btn-primary {
+    @apply px-6 py-3 bg-terracotta hover:bg-earth text-cream rounded-md transition-colors duration-200 font-medium;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 border-2 border-earth dark:border-cream text-earth dark:text-cream hover:bg-earth hover:text-cream dark:hover:bg-cream dark:hover:text-earth rounded-md transition-all duration-200 font-medium;
+  }
+
+  .prose-custom {
+    @apply prose prose-lg dark:prose-invert max-w-none;
+    @apply prose-headings:font-serif prose-headings:text-earth dark:prose-headings:text-cream;
+    @apply prose-p:text-stone dark:prose-p:text-ash prose-p:leading-relaxed;
+    @apply prose-a:text-terracotta dark:prose-a:text-sage prose-a:no-underline hover:prose-a:underline;
+    @apply prose-strong:text-earth dark:prose-strong:text-cream;
+    @apply prose-code:text-terracotta dark:prose-code:text-sage;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.8s ease-in-out;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.6s ease-out;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.5s ease-out;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection colors */
+::selection {
+  background-color: #C7856A;
+  color: #FAF7F0;
+}
+
+::-moz-selection {
+  background-color: #C7856A;
+  color: #FAF7F0;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--sand);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--stone);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--earth);
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: var(--charcoal);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: var(--ash);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: var(--cream);
+}
